@@ -1,0 +1,38 @@
+<section class="tool-card pattern-tool">
+  <div class="tool-icon">🪞</div>
+  <h2>Where Have I Felt This Before?</h2>
+  <p class="tool-description">
+    A gentle reflection tool to help you notice whether this feeling or reaction has appeared before.
+  </p>
+
+  <button class="tool-button" id="startPatternTool">
+    Help me explore this pattern
+  </button>
+
+  <div class="tool-body hidden" id="patternToolBody">
+    <div class="prompt-box">
+      <p class="prompt-label">Reflection prompt</p>
+      <h3 id="patternPrompt"></h3>
+
+      <textarea
+        id="patternResponse"
+        rows="5"
+        placeholder="Write whatever comes up for you..."
+      ></textarea>
+
+      <div class="tool-actions">
+        <button class="secondary-button" id="backPatternBtn">Back</button>
+        <button class="tool-button small" id="nextPatternBtn">Next</button>
+      </div>
+    </div>
+
+    <div class="result-box hidden" id="patternResult">
+      <p class="prompt-label">Gentle insight</p>
+      <p id="patternSummary"></p>
+
+      <button class="tool-button small" id="resetPatternBtn">
+        Start again
+      </button>
+    </div>
+  </div>
+</section>
